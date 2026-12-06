@@ -1,96 +1,186 @@
 # SkillHub – Service Booking Platform 🚀
 
-SkillHub is a startup-style **service booking web application** that connects customers with local service providers.  
-Users can browse services, book appointments, and manage bookings efficiently.  
 
-This project is built using **ASP.NET MVC** and demonstrates real-world web development concepts.
 
----
+SkillHub is a startup-style **service booking web application** designed to connect customers with local service providers. It provides a convenient platform where customers can discover services, book appointments, and manage their bookings, while service providers can manage their services and booking requests.
 
-📌 Project Features
+Built using **ASP.NET MVC and C#**, SkillHub demonstrates practical web development concepts through a real-world service booking workflow.
 
- 👤 User Roles
+## 🌐 Live Demo
 
- 1️⃣ Service Provider
-- Register and manage offered services
-- Set availability
-- Accept or reject bookings
+Explore the deployed application:
+
+[**Visit SkillHub**](http://skillhub-app.runasp.net/)
+
+## 📌 Project Overview
+
+SkillHub aims to simplify the traditional service booking process by bringing customers and service providers together through a centralized digital platform.
+
+The application provides separate experiences for customers and service providers, allowing both roles to interact with the platform according to their needs.
+
+## ✨ Features
+
+### 👤 Customer Module
+
+- Register and log in to the platform
+- Browse and search available services
+- View service details
+- Book services by selecting a date and time
+- View booking history
+- Manage profile information
+
+### 🛠️ Service Provider Module
+
+- Register and log in as a service provider
+- Add and manage offered services
+- Set service availability
+- Accept or reject booking requests
 - View customer bookings
 
- 2️⃣ Customer
-- Browse and search services
-- Book services by date and time
-- View booking history
-- Manage profile
+### 🌟 General Features
 
+- Role-based authentication for customers and service providers
+- Organized service and booking management
+- User-friendly interface
+- Responsive design
+- Structured MVC architecture
 
+## 🛠️ Technology Stack
 
-🛠️ Technologies Used
+| Category                | Technologies              |
+| ----------------------- | ------------------------- |
+| Backend                 | ASP.NET MVC, .NET         |
+| Programming Language    | C#                        |
+| Database                | SQL Server                |
+| Data Access             | Entity Framework / Dapper |
+| Frontend                | HTML5, CSS3, JavaScript   |
+| UI Framework            | Bootstrap 5               |
+| Development Environment | Visual Studio             |
+| Version Control         | Git & GitHub              |
 
-- **ASP.NET MVC**
-- **C#**
-- **Entity Framework / Dapper**
-- **SQL Server**
-- **Bootstrap 5**
-- **HTML5, CSS3, JavaScript**
-- **Git & GitHub**
+## 🏗️ Project Architecture
 
+SkillHub follows the **Model-View-Controller (MVC)** architectural pattern, separating application logic, data handling, and presentation.
 
+This structure helps maintain organized, modular, and maintainable code.
 
-🧱 Project Structure
+### Project Structure
 
+```text
 SkillHub/
-│── Controllers/
-│── Models/
-│── Views/
-│── wwwroot/
-│── Data/
-│── Migrations/
-│── appsettings.json
-│── Program.cs
-│── README.md
+│
+├── Controllers/
+├── Models/
+├── Views/
+├── wwwroot/
+├── Data/
+├── Migrations/
+│
+├── appsettings.json
+├── Program.cs
+├── README.md
+└── SkillHub.sln
+```
 
+*The directory structure may vary slightly depending on the current implementation.*
 
----
+## 🚀 Installation & Setup
 
-## ⚙️ Installation & Setup
+Follow these steps to run SkillHub locally.
 
-1. Clone the repository:
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Visual Studio
+- .NET SDK compatible with the project
+- SQL Server
+- Git
+
+### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/Memoona-Kaleem00/SkillHub.git
 ```
-2.Open the project in Visual Studio / VS Code
-3.Configure the database connection in appsettings.json
-4.Run database migrations (if applicable)
-5.Run the application:
+
+### 2. Open the Project
+
+Open the cloned repository in Visual Studio or VS Code.
+
+If a solution file (`.sln`) is available, open it in Visual Studio.
+
+### 3. Configure the Database
+
+Update the database connection string in `appsettings.json` according to your local SQL Server configuration.
+
+### 4. Apply Database Migrations
+
+If the project uses Entity Framework migrations, apply the migrations to create or update the database.
+
+### 5. Restore Dependencies
+
+Restore the required NuGet packages.
+
+### 6. Run the Application
+
+Using the .NET CLI:
+
 ```bash
-  dotnet run
+dotnet run
 ```
 
+Alternatively, run the project directly through Visual Studio.
 
-Purpose of the Project
--Demonstrate full-stack web development
--Apply MVC architecture
--Implement role-based authentication for providers and customers
--Build a functional service booking workflow
+## 📸 Screenshots
 
-Future Enhancements
--Online payment integration
--Email & SMS notifications
--Service ratings and reviews
--Analytics dashboard for service providers
--API-based mobile app support
+Screenshots of the application can be added here to showcase its interface and functionality.
 
-👩‍💻 Author
-Memoona Kaleem
+\<!-- Add your screenshots in a screenshots folder and uncomment the examples below.  ![SkillHub Homepage]\(screenshots/homepage.png)  ![Customer Dashboard]\(screenshots/customer-dashboard.png)  ![Service Provider Dashboard]\(screenshots/provider-dashboard.png) -->
+
+## 🎯 Project Purpose
+
+The purpose of SkillHub is to:
+
+- Demonstrate full-stack web development
+- Apply the MVC architectural pattern
+- Implement role-based authentication
+- Develop a functional service booking workflow
+- Practice database integration and data management
+- Build a practical web application using modern development technologies
+
+## 🔮 Future Enhancements
+
+Planned improvements include:
+
+- Online payment integration
+- Email and SMS booking notifications
+- Service ratings and customer reviews
+- Analytics dashboard for service providers
+- Advanced service search and filtering
+- API support for a mobile application
+
+## 📚 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- ASP.NET MVC application development
+- C# and .NET
+- Database integration with SQL Server
+- Entity Framework and data access concepts
+- Frontend development using Bootstrap
+- Role-based application functionality
+- Git and GitHub version control
+
+## 👩‍💻 Author
+
+**Memoona Kaleem**
+
 Software Engineering Student
-GitHub: Memoona-Kaleem00
 
-📄 License
-This project is for educational purposes.
+- GitHub: [Memoona-Kaleem00](https://github.com/Memoona-Kaleem00)
+- Live Project: [SkillHub](http://skillhub-app.runasp.net/)
 
+---
 
-
-
-
+⭐ *SkillHub – Making Service Booking Simple and Convenient.*
 
