@@ -132,10 +132,12 @@ dotnet run
 Alternatively, run the project directly through Visual Studio.
 
 ## 📸 Screenshots
+<img width="958" height="407" alt="image" src="https://github.com/user-attachments/assets/b370ddb1-a5ca-43ad-b575-9e25cf354e9d" />
+<img width="959" height="407" alt="image" src="https://github.com/user-attachments/assets/77971b99-eab7-4c5c-a486-6c65f5ab199d" />
+<img width="953" height="381" alt="image" src="https://github.com/user-attachments/assets/4505630c-ecfc-4ab9-876a-d535e53f2300" />
+<img width="935" height="392" alt="image" src="https://github.com/user-attachments/assets/d00c6fdf-76d6-45ac-93c5-fd3491c4e62f" />
+<img width="953" height="403" alt="image" src="https://github.com/user-attachments/assets/754beda2-ceb7-475c-a203-3fa94945f6df" />
 
-Screenshots of the application can be added here to showcase its interface and functionality.
-
-\<!-- Add your screenshots in a screenshots folder and uncomment the examples below.  ![SkillHub Homepage]\(screenshots/homepage.png)  ![Customer Dashboard]\(screenshots/customer-dashboard.png)  ![Service Provider Dashboard]\(screenshots/provider-dashboard.png) -->
 
 ## 🎯 Project Purpose
 
